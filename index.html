@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LUMIS — Fuel Your Future</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- LOADER -->
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-inner">
+      <div class="loader-logo">LUMIS</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <div class="loader-text">Initializing experience…</div>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">LUMIS<span class="logo-dot">.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about"        class="nav-link">About</a></li>
+        <li><a href="#features"     class="nav-link">Features</a></li>
+        <li><a href="#products"     class="nav-link">Products</a></li>
+        <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+        <li><a href="#gallery"      class="nav-link">Gallery</a></li>
+        <li><a href="#contact"      class="nav-link">Contact</a></li>
+      </ul>
+      <a href="#products" class="nav-cta">Shop Now</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <canvas class="hero-canvas" id="heroCanvas"></canvas>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <!-- LEFT floating cards -->
+    <div class="floating-card card-a" data-depth="0.4">
+      <img src="https://images.unsplash.com/photo-1622543925917-763c34d1a86e?w=220&q=80" alt="Pure Vitality" />
+      <span>Pure Vitality</span>
+    </div>
+    <div class="floating-card card-e" data-depth="0.3">
+      <img src="https://images.unsplash.com/photo-1583373834259-46cc92173cb7?w=220&q=80" alt="Daily Boost" />
+      <span>Daily Boost</span>
+    </div>
+
+    <!-- RIGHT floating cards -->
+    <div class="floating-card card-b" data-depth="0.6">
+      <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=220&q=80" alt="Clean Energy" />
+      <span>Clean Energy</span>
+    </div>
+    <div class="floating-card card-c" data-depth="0.2">
+      <img src="https://images.unsplash.com/photo-1610970881699-44a5587cabec?w=220&q=80" alt="Zero Compromise" />
+      <span>Zero Compromise</span>
+    </div>
+    <div class="floating-card card-d" data-depth="0.5">
+      <img src="https://images.unsplash.com/photo-1543362906-acfc16c67564?w=220&q=80" alt="Raw Power" />
+      <span>Raw Power</span>
+    </div>
+
+    <div class="hero-content">
+      <h1 class="hero-title">
+        <span class="title-line"        data-text="FUEL">FUEL</span>
+        <span class="title-line accent" data-text="THE">THE</span>
+        <span class="title-line"        data-text="MACHINE">MACHINE</span>
+      </h1>
+      <p class="hero-sub">
+        Precision nutrition engineered for peak human performance.<br />
+        Clean. Raw. Uncompromised.
+      </p>
+      <div class="hero-actions">
+        <a href="#products" class="btn btn-primary">
+          <span>Explore Products</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <a href="#about" class="btn btn-ghost">
+          <span>Our Science</span>
+        </a>
+      </div>
+
+      <!-- STATS with full descriptive labels -->
+      <div class="hero-stats">
+        <div class="stat">
+          <div class="stat-row">
+            <span class="stat-num" data-target="100">0</span><span class="stat-suffix">%</span>
+          </div>
+          <p class="stat-label">100% Natural</p>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <div class="stat-row">
+            <span class="stat-num" data-target="50">0</span><span class="stat-suffix">K+</span>
+          </div>
+          <p class="stat-label">50K+ Customers</p>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <div class="stat-row">
+            <span class="stat-num" data-target="200">0</span><span class="stat-suffix">K</span>
+          </div>
+          <p class="stat-label">200K Happy Users</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll line only — no SCROLL text -->
+    <div class="hero-scroll-indicator">
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>CLEAN INGREDIENTS</span><span class="sep">✦</span>
+      <span>NO FILLERS</span><span class="sep">✦</span>
+      <span>SCIENCE-BACKED</span><span class="sep">✦</span>
+      <span>SUSTAINABLY SOURCED</span><span class="sep">✦</span>
+      <span>LAB TESTED</span><span class="sep">✦</span>
+      <span>PREMIUM QUALITY</span><span class="sep">✦</span>
+      <span>CLEAN INGREDIENTS</span><span class="sep">✦</span>
+      <span>NO FILLERS</span><span class="sep">✦</span>
+      <span>SCIENCE-BACKED</span><span class="sep">✦</span>
+      <span>SUSTAINABLY SOURCED</span><span class="sep">✦</span>
+      <span>LAB TESTED</span><span class="sep">✦</span>
+      <span>PREMIUM QUALITY</span><span class="sep">✦</span>
+    </div>
+  </div>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="about" id="about">
+    <div class="about-container">
+      <div class="about-image-wrap reveal-left">
+        <div class="about-img-frame">
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=700&q=85" alt="About LUMIS" class="about-img tilt-img" />
+          <div class="img-overlay-badge">
+            <i class="fa-solid fa-leaf"></i>
+            <span>100% Organic</span>
+          </div>
+        </div>
+        <div class="about-img-accent"></div>
+      </div>
+      <div class="about-text reveal-right">
+        <div class="section-eyebrow">Our Philosophy</div>
+        <h2 class="section-title">Food as <em>Medicine.</em><br />Performance as <em>Purpose.</em></h2>
+        <p class="about-body">LUMIS was born from a single obsession: what happens when you remove every compromise from nutrition? We source ingredients at their peak, process nothing that doesn't need processing, and formulate every product with rigorous science.</p>
+        <p class="about-body">No artificial sweeteners. No mystery fillers. No grey areas. Just the cleanest fuel your body has ever experienced.</p>
+        <div class="about-pills">
+          <span class="pill"><i class="fa-solid fa-check-circle"></i> Cold-pressed</span>
+          <span class="pill"><i class="fa-solid fa-check-circle"></i> Vegan certified</span>
+          <span class="pill"><i class="fa-solid fa-check-circle"></i> Gluten-free</span>
+          <span class="pill"><i class="fa-solid fa-check-circle"></i> Non-GMO</span>
+        </div>
+        <a href="#features" class="btn btn-primary">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FEATURES ========== -->
+  <section class="features" id="features">
+    <div class="features-header reveal-up">
+      <div class="section-eyebrow">Why LUMIS</div>
+      <h2 class="section-title">Built Differently.<br />From the <em>Ground Up.</em></h2>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card reveal-up" style="--delay:0s">
+        <div class="card-glow"></div>
+        <div class="card-icon"><i class="fa-solid fa-flask-vial"></i></div>
+        <h3>Lab-Verified Purity</h3>
+        <p>Every batch is third-party tested for purity, potency, and freedom from contaminants — results published publicly.</p>
+        <div class="card-arrow"><i class="fa-solid fa-arrow-up-right"></i></div>
+      </div>
+      <div class="feature-card reveal-up" style="--delay:0.1s">
+        <div class="card-glow"></div>
+        <div class="card-icon"><i class="fa-solid fa-seedling"></i></div>
+        <h3>Origin Transparency</h3>
+        <p>Scan any product to trace each ingredient back to the exact farm, harvest season, and supplier. Total traceability.</p>
+        <div class="card-arrow"><i class="fa-solid fa-arrow-up-right"></i></div>
+      </div>
+      <div class="feature-card reveal-up" style="--delay:0.2s">
+        <div class="card-glow"></div>
+        <div class="card-icon"><i class="fa-solid fa-bolt"></i></div>
+        <h3>Bioavailability First</h3>
+        <p>Formulas designed around absorption. What your body can use matters more than what's on the label.</p>
+        <div class="card-arrow"><i class="fa-solid fa-arrow-up-right"></i></div>
+      </div>
+      <div class="feature-card reveal-up" style="--delay:0.3s">
+        <div class="card-glow"></div>
+        <div class="card-icon"><i class="fa-solid fa-earth-americas"></i></div>
+        <h3>Planet-Positive</h3>
+        <p>Carbon-neutral shipping, compostable packaging, and 1% of revenue donated to regenerative agriculture programs.</p>
+        <div class="card-arrow"><i class="fa-solid fa-arrow-up-right"></i></div>
+      </div>
+      <div class="feature-card reveal-up" style="--delay:0.4s">
+        <div class="card-glow"></div>
+        <div class="card-icon"><i class="fa-solid fa-microscope"></i></div>
+        <h3>Clinical Dosing</h3>
+        <p>No proprietary blends hiding sub-therapeutic doses. Every active ingredient is dosed exactly where the research says it works.</p>
+        <div class="card-arrow"><i class="fa-solid fa-arrow-up-right"></i></div>
+      </div>
+      <div class="feature-card reveal-up" style="--delay:0.5s">
+        <div class="card-glow"></div>
+        <div class="card-icon"><i class="fa-solid fa-dna"></i></div>
+        <h3>Personalized Protocols</h3>
+        <p>Take our biology quiz and receive a stack curated by our nutritional scientists for your unique goals.</p>
+        <div class="card-arrow"><i class="fa-solid fa-arrow-up-right"></i></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PRODUCTS (5 total) ========== -->
+  <section class="products" id="products">
+    <div class="products-header reveal-up">
+      <div class="section-eyebrow">Our Range</div>
+      <h2 class="section-title">The <em>Collection.</em></h2>
+    </div>
+
+    <div class="products-showcase">
+      <!-- Large hero product -->
+      <div class="product-item product-large reveal-left">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1622543925917-763c34d1a86e?w=900&q=85" alt="Vitality Stack" class="product-img" />
+          <div class="product-overlay">
+            <a href="#contact" class="btn btn-primary btn-sm">Add to Cart</a>
+          </div>
+        </div>
+        <div class="product-info">
+          <span class="product-cat">Core Range</span>
+          <h3 class="product-name">Vitality Stack</h3>
+          <p class="product-desc">A complete daily foundation — adaptogens, greens, omegas, and probiotics unified in one precision protocol. Formulated for those who demand the absolute best from their body every single day.</p>
+          <ul class="product-features">
+            <li><i class="fa-solid fa-check"></i> 12 adaptogenic herbs for stress resilience</li>
+            <li><i class="fa-solid fa-check"></i> Omega-3 from wild-caught fish oil</li>
+            <li><i class="fa-solid fa-check"></i> 10 Billion CFU probiotic blend</li>
+            <li><i class="fa-solid fa-check"></i> Cold-pressed supergreens complex</li>
+          </ul>
+          <div class="product-price"><span class="price">$89</span><span class="price-sub">/ 30-day supply</span></div>
+        </div>
+      </div>
+
+      <!-- 2×2 grid of 4 products -->
+      <div class="product-stack product-grid-4">
+
+        <div class="product-item reveal-up" style="--delay:0s">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=600&q=85" alt="Clean Greens" class="product-img" />
+            <div class="product-overlay"><a href="#contact" class="btn btn-primary btn-sm">Add to Cart</a></div>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Greens</span>
+            <h3 class="product-name">Clean Greens+</h3>
+            <p class="product-desc">47 cold-pressed supergreens in a single scoop. Daily phytonutrient insurance.</p>
+            <div class="product-price"><span class="price">$54</span><span class="price-sub">/ 30-day supply</span></div>
+          </div>
+        </div>
+
+        <div class="product-item reveal-up" style="--delay:0.1s">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1610970881699-44a5587cabec?w=600&q=85" alt="Protein Pure" class="product-img" />
+            <div class="product-overlay"><a href="#contact" class="btn btn-primary btn-sm">Add to Cart</a></div>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Protein</span>
+            <h3 class="product-name">Protein Pure</h3>
+            <p class="product-desc">Grass-fed whey isolate, cold-processed. 27g protein. Nothing else.</p>
+            <div class="product-price"><span class="price">$62</span><span class="price-sub">/ 30 servings</span></div>
+          </div>
+        </div>
+
+        <!-- NEW: Raw Power -->
+        <div class="product-item reveal-up" style="--delay:0.2s">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1543362906-acfc16c67564?w=600&q=85" alt="Raw Power" class="product-img" />
+            <div class="product-overlay"><a href="#contact" class="btn btn-primary btn-sm">Add to Cart</a></div>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Performance</span>
+            <h3 class="product-name">Raw Power</h3>
+            <p class="product-desc">Pre-workout fuel from real whole-food sources. No junk, pure fire.</p>
+            <div class="product-price"><span class="price">$48</span><span class="price-sub">/ 25 servings</span></div>
+          </div>
+        </div>
+
+        <!-- NEW: Daily Boost -->
+        <div class="product-item reveal-up" style="--delay:0.3s">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1583373834259-46cc92173cb7?w=600&q=85" alt="Daily Boost" class="product-img" />
+            <div class="product-overlay"><a href="#contact" class="btn btn-primary btn-sm">Add to Cart</a></div>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Wellness</span>
+            <h3 class="product-name">Daily Boost</h3>
+            <p class="product-desc">Adaptogenic mushrooms, vitamin C and zinc — your morning ritual in one clean capsule.</p>
+            <div class="product-price"><span class="price">$39</span><span class="price-sub">/ 30-day supply</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS (11 cards, horizontal scroll) ========== -->
+  <section class="testimonials" id="testimonials">
+    <div class="testimonials-header reveal-up">
+      <div class="section-eyebrow">Reviews</div>
+      <h2 class="section-title">The People<br />Have <em>Spoken.</em></h2>
+    </div>
+
+    <div class="testimonials-track-wrap">
+      <div class="testimonials-track" id="testimonialsTrack">
+
+        <div class="testimonial-card">
+          <div class="tcard-top">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop&q=80" alt="Sarah K." class="tcard-avatar" />
+            <div class="tcard-meta"><strong>Sarah K.</strong><span>Performance Coach</span></div>
+            <div class="tcard-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          </div>
+          <blockquote>"I've tried every greens powder on the market. LUMIS is the only one where I can genuinely feel a difference within the first week. The recovery is real."</blockquote>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="tcard-top">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&q=80" alt="Marcus T." class="tcard-avatar" />
+            <div class="tcard-meta"><strong>Marcus T.</strong><span>Ultra-marathoner</span></div>
+            <div class="tcard-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          </div>
+          <blockquote>"Transparency is everything to me as an athlete. LUMIS publishes their lab reports and I can trace every ingredient. No other brand does this."</blockquote>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="tcard-top">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=80&h=80&fit=crop&q=80" alt="Priya M." class="tcard-avatar" />
+            <div class="tcard-meta"><strong>Priya M.</strong><span>Registered Dietitian</span></div>
+            <div class="tcard-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          </div>
+          <blockquote>"As an RD I'm extremely sceptical of supplements. LUMIS is the one brand I recommend without hesitation. The clinical dosing is simply unmatched."</blockquote>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="tcard-top">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&h=80&fit=crop&q=80" alt="James W." class="tcard-avatar" />
+            <div class="tcard-meta"><strong>James W.</strong><span>Biohacker & Founder</span></div>
+            <div class="tcard-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          </div>
+          <blockquote>"I track HRV, sleep, and bloodwork obsessively. The Vitality Stack moved my biomarkers in ways I only expected from prescription interventions."</blockquote>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="tcard-top">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&h=80&fit=crop&q=80" alt="Elena R." class="tcard-avatar" />
+            <div class="tcard-meta"><strong>Elena R.</strong><span>Yoga Instructor</span></div>
+            <div class="tcard-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          </div>
+          <blockquote>"Finally a protein powder that doesn't taste like chemicals. The vanilla flavour is just real vanilla. Mind-blowing how simple that was."</blockquote>
+        </div>
+
+        <!-- 6 NEW reviews -->
+        <div class="testimonial-card">
+          <div class="tcard-top">
+            <img src="https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=80&h=80&fit=crop&q=80" alt="Ryan C." class="tcard-avatar" />
+            <div class="tcard-meta"><strong>Ryan C.</strong><span>CrossFit Athlete</span></div>
+            <div class="tcard-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          </div>
+          <blockquote>"Raw Power is my go-to pre-workout now. Clean energy, zero crash, and I can read every ingredient on the label. Total game changer."</blockquote>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="tcard-top">
+            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=80&h=80&fit=crop&q=80" alt="Nadia S." class="tcard-avatar" />
+            <div class="tcard-meta"><strong>Nadia S.</strong><span>Wellness Blogger</span></div>
+            <div class="tcard-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          </div>
+          <blockquote>"I've been writing about wellness for 6 years. LUMIS is the most honest supplement brand I've reviewed. No hype — just real, measurable results."</blockquote>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="tcard-top">
+            <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=80&h=80&fit=crop&q=80" alt="Tom B." class="tcard-avatar" />
+            <div class="tcard-meta"><strong>Tom B.</strong><span>Personal Trainer</span></div>
+            <div class="tcard-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          </div>
+          <blockquote>"I recommend LUMIS to every single one of my clients. The Daily Boost alone has cut their sick days in half. Remarkable product."</blockquote>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="tcard-top">
+            <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=80&h=80&fit=crop&q=80" alt="Amara L." class="tcard-avatar" />
+            <div class="tcard-meta"><strong>Amara L.</strong><span>Nutritionist</span></div>
+            <div class="tcard-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          </div>
+          <blockquote>"The Clean Greens+ formula is genuinely impressive. 47 whole-food sources without any fillers — my clients see visible energy improvement in days."</blockquote>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="tcard-top">
+            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=80&h=80&fit=crop&q=80" alt="Derek M." class="tcard-avatar" />
+            <div class="tcard-meta"><strong>Derek M.</strong><span>Endurance Cyclist</span></div>
+            <div class="tcard-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          </div>
+          <blockquote>"200km rides every weekend. LUMIS Vitality Stack keeps my recovery time under 24 hours consistently. Nothing else has come close for me."</blockquote>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="tcard-top">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=80&h=80&fit=crop&q=80" alt="Yuki T." class="tcard-avatar" />
+            <div class="tcard-meta"><strong>Yuki T.</strong><span>Functional Medicine Dr.</span></div>
+            <div class="tcard-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          </div>
+          <blockquote>"As a functional medicine physician I'm very selective about what I put in my body. LUMIS meets every standard I hold — clean, tested, and effective."</blockquote>
+        </div>
+
+      </div><!-- end track -->
+
+      <div class="testimonials-controls">
+        <button class="t-btn t-prev" id="tPrev" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+        <div class="t-dots" id="tDots"></div>
+        <button class="t-btn t-next" id="tNext" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GALLERY ========== -->
+  <section class="gallery" id="gallery">
+    <div class="gallery-header reveal-up">
+      <div class="section-eyebrow">Lifestyle</div>
+      <h2 class="section-title">Live the <em>LUMIS Life.</em></h2>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item gi-tall reveal-up" style="--delay:0s">
+        <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=600&q=80" alt="Training" />
+        <div class="gi-overlay"><span>Train Hard</span></div>
+      </div>
+      <div class="gallery-item reveal-up" style="--delay:0.1s">
+        <img src="https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?w=600&q=80" alt="Nutrition" />
+        <div class="gi-overlay"><span>Eat Clean</span></div>
+      </div>
+      <div class="gallery-item reveal-up" style="--delay:0.2s">
+        <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600&q=80" alt="Recovery" />
+        <div class="gi-overlay"><span>Recover Deep</span></div>
+      </div>
+      <div class="gallery-item gi-wide reveal-up" style="--delay:0.3s">
+        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=900&q=80" alt="Performance" />
+        <div class="gi-overlay"><span>Perform Beyond</span></div>
+      </div>
+      <div class="gallery-item reveal-up" style="--delay:0.4s">
+        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=600&q=80" alt="Ingredients" />
+        <div class="gi-overlay"><span>Source Purely</span></div>
+      </div>
+      <div class="gallery-item reveal-up" style="--delay:0.5s">
+        <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?w=600&q=80" alt="Fresh food" />
+        <div class="gi-overlay"><span>Nourish Deeply</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="contact" id="contact">
+    <div class="contact-bg-orb"></div>
+    <div class="contact-container">
+      <div class="contact-info reveal-left">
+        <div class="section-eyebrow">Get in Touch</div>
+        <h2 class="section-title">Start Your<br /><em>Journey Today.</em></h2>
+        <p>Questions, wholesale inquiries, or just want to say hello — our team of nutritional scientists and wellness experts is here for you.</p>
+        <ul class="contact-list">
+          <li><i class="fa-solid fa-envelope"></i><span>hello@lumis.co</span></li>
+          <li><i class="fa-solid fa-phone"></i><span>077-1234567</span></li>
+          <li><i class="fa-solid fa-location-dot"></i><span>42 Galle Road, Colombo 03, Sri Lanka</span></li>
+        </ul>
+        <div class="contact-socials">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="contact-form-wrap reveal-right">
+        <div class="glass-form">
+          <h3>Send a Message</h3>
+          <div class="form-group">
+            <input type="text" id="fname" placeholder=" " required />
+            <label for="fname">Full Name</label>
+          </div>
+          <div class="form-group">
+            <input type="email" id="femail" placeholder=" " required />
+            <label for="femail">Email Address</label>
+          </div>
+          <div class="form-group">
+            <select id="fsubject">
+              <option value="" disabled selected></option>
+              <option>Product Inquiry</option>
+              <option>Wholesale / Partnership</option>
+              <option>Press & Media</option>
+              <option>Other</option>
+            </select>
+            <label for="fsubject">Subject</label>
+          </div>
+          <div class="form-group">
+            <textarea id="fmsg" rows="4" placeholder=" " required></textarea>
+            <label for="fmsg">Your Message</label>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="formSubmit">
+            <span>Send Message</span>
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">LUMIS<span class="logo-dot">.</span></div>
+        <p>Fuel the machine.<br />Honour the body.</p>
+      </div>
+      <div class="footer-nav">
+        <div class="fn-col">
+          <strong>Products</strong>
+          <a href="#">Vitality Stack</a>
+          <a href="#">Clean Greens+</a>
+          <a href="#">Protein Pure</a>
+          <a href="#">Raw Power</a>
+          <a href="#">Daily Boost</a>
+        </div>
+        <div class="fn-col">
+          <strong>Company</strong>
+          <a href="#">About</a>
+          <a href="#">Science</a>
+          <a href="#">Sustainability</a>
+          <a href="#">Blog</a>
+        </div>
+        <div class="fn-col">
+          <strong>Support</strong>
+          <a href="#">FAQ</a>
+          <a href="#">Shipping</a>
+          <a href="#">Returns</a>
+          <a href="#">Contact</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 CHAMIKA. ALL RIGHTS RESERVED.</p>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms</a>
+        <a href="#">Cookies</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
